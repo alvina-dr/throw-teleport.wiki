@@ -41,15 +41,23 @@ $${\color{red}Welcome \space \color{lightblue}To \space \color{lightgreen}Github
 
 ![Static Badge](https://img.shields.io/badge/test)
 
-> [!IMPORTANT]\
-> Since the GitHub API
+> [!NOTE]
+> This is a note.
 
+> [!TIP]
+> This is a tip. (Supported since 14 Nov 2023)
 
-> [!WARNING]\
-> blabla
+> [!IMPORTANT]
+> Crutial information comes here.
 
-> [!NOTE]\
-> bis
+> [!CAUTION]
+> Negative potential consequences of an action. (Supported since 14 Nov 2023)
+
+> [!WARNING]
+> Critical content comes here.
+
+| WARNING: be careful to baz the quux before initializing the retro encabulator! |
+| --- |
 
 <a href="https://github.com/anuraghazra/github-readme-stats">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats" />
