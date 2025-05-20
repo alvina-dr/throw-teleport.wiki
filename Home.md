@@ -27,3 +27,7 @@ My name's Alvina and I'm a french gameplay programmer. Now working at Hookaria G
 
 ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) [![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff&style=for-the-badge)](#) [![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=fff&style=for-the-badge)](#) [![Asana](https://img.shields.io/badge/Asana-F06A6A?logo=asana&logoColor=fff&style=for-the-badge)](#)
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/vMCI-FJ7gKw?si=oe1QvSM0BMWisQYD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+$${\color{red}Welcome \space \color{lightblue}To \space \color{lightgreen}Github}$$
+
