@@ -1,0 +1,1 @@
+this is a footer that will be on every page of the wiki
