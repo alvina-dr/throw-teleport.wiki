@@ -31,3 +31,22 @@ My name's Alvina and I'm a french gameplay programmer. Now working at Hookaria G
 
 $${\color{red}Welcome \space \color{lightblue}To \space \color{lightgreen}Github}$$
 
+<span style="color:blue">some *blue* text</span>.
+
+<div style="background-color: rgb(50, 50, 50); display:flex; flex-direction:row;">
+<p>blablabla</p>
+<p>blablabla</p>
+<p>blablabla</p>
+</div>
+
+![Static Badge](https://img.shields.io/badge/test)
+
+> [!IMPORTANT]\
+> Since the GitHub API
+
+
+> [!WARNING]\
+> blabla
+
+> [!NOTE]\
+> bis
